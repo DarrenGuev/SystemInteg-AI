@@ -1,0 +1,75 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+html {
+    background-color: #251010;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.header{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.header .video-back {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100vh;
+    width: auto;
+    min-width: 105%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10000;
+    width: 100%;
+    background: transparent;
+}
+
+.msg {
+    position: relative;
+    z-index: 2;
+    height: calc(100vh - 56px); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-hero {
+    position: relative;
+    z-index: 2;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 12px 18px rgba(0,0,0,0.45);
+}
+.navbar-brand {
+    height: 40px;
+    line-height: 0;
+    display: inline-flex;
+    align-items: center;
+    overflow: visible;
+}
+
+.navbar-brand img {
+    height: 100px;
+    width: auto;
+    transform: scale(1.4);
+    transform-origin: left center;
+}
+
+.navbar-scrolled {
+    background-color: #251010 !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
