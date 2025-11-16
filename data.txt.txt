@@ -27,7 +27,114 @@ Grotto along the trail - Pürrena viewpoint with views of the Pre Alps
 Region: Senseland and Gantrisch Nature Park, Fribourg Conservation Area:
 Breccaschlund nature reserve near the lake
 
-Greetings Data: User Greetings Prompts → Suggested Responses: - “Hello”,
+Tourist Attractions:
+- Riggisalp Cable Car: Chairlift from Schwarzsee to Riggisalp (1500 m), operating year-round
+- Traditional Alpine Cheese Dairy: Watch cheese-making over open fire at Riggisalp
+- Seeweid Waterfall: Scenic waterfall accessible via hiking trail
+- Dragon Sculpture: Large dragon art installation along the lakeside trail
+- Whale Fin Sculpture: Distinctive art piece rising from the lake water
+- Gypsera Museum: Local museum showcasing the region's history and culture
+- St. Theodul Chapel: Historic chapel near the lake
+
+Accommodation:
+- Hotel Hostellerie am Schwarzsee: Lakeside hotel with restaurant and wellness facilities
+- Berghaus Riggisalp: Mountain guesthouse at the top of the cable car
+- Hotel Bad Schwarzsee: Traditional Swiss hotel with spa
+- Alpenblick Guesthouse: Family-run accommodation with mountain views
+- Camping Schwarzsee: Campground with facilities, open May to October
+- Holiday Apartments: Various chalets and apartments available for rent in the village
+
+Restaurants and Dining:
+- Restaurant Gypsera: Traditional Swiss cuisine, fondue specialty
+- Bergrestaurant Riggisalp: Mountain restaurant with panoramic views
+- Hostellerie Restaurant: Fine dining with local Fribourg specialties
+- Stall Restaurant: Casual dining, known for rösti and Alpine dishes
+- Café am See: Lakeside café with snacks and beverages
+- Alpine Dairy Farm: Fresh cheese and dairy products available for purchase
+
+Transportation:
+- By Car: 30 km from Fribourg (45 minutes), parking available near the lake (CHF 5-10/day)
+- By Train: Take train to Fribourg, then bus route 160 to Schwarzsee (approximately 1 hour)
+- By Bus: Regular bus service from Fribourg station (Line 160)
+- Nearest Airport: Bern Airport (60 km), Zurich Airport (150 km)
+- Parking Areas: Main parking near lake, additional parking at cable car station
+
+Events and Festivals:
+- Schwarzsee Mountain Festival: Annual event in August with live music and local food
+- Winter Ice Festival: February celebration when lake is frozen
+- Alpine Cheese Festival: Summer event showcasing traditional cheese-making
+- New Year's Eve Torchlight Parade: Traditional celebration with fireworks
+- Summer Concert Series: July-August outdoor concerts by the lake
+- Traditional Swiss Wrestling (Schwingen): Occasional events in summer
+
+Weather and Best Time to Visit:
+- Summer (June-September): Average temperature 15-25°C, best for hiking and swimming
+- Winter (December-March): Average temperature -5 to 5°C, ideal for winter sports
+- Spring (April-May): Melting snow, wildflowers blooming, 5-15°C
+- Autumn (October-November): Beautiful fall colors, 5-15°C, quieter season
+- Peak Season: July-August (summer), December-February (winter)
+- Rainfall: Moderate throughout year, rainiest months May and June
+- Snow Season: Typically November to April
+
+History and Culture:
+- First mentioned in historical documents in 1447
+- Named "Black Lake" due to dark water caused by peat and minerals
+- Part of German-speaking Sense district in bilingual Canton of Fribourg
+- Traditional farming and cheese-making heritage dating back centuries
+- Popular tourist destination since late 19th century
+- Protected nature area established in 1960s
+- Important pilgrimage site with St. Theodul Chapel
+- Local traditions include yodeling, alphorn playing, and folk dancing
+
+Wildlife and Flora:
+- Fish Species: Brown trout, Arctic char, pike
+- Birds: Golden eagles, Alpine choughs, black woodpeckers, nutcrackers
+- Mammals: Red deer, chamois, marmots, foxes, lynx (rare)
+- Flora: Alpine wildflowers (edelweiss, gentian), mountain pine, spruce forests
+- Protected Species: Several rare orchid species in surrounding meadows
+- Butterflies: Over 50 species including Alpine butterfly varieties
+- Best Wildlife Viewing: Early morning or dusk, especially in Brecca Valley
+
+Nearby Towns and Cities:
+- Fribourg: 30 km northwest, historic city with medieval old town
+- Bern: 50 km north, Swiss capital city
+- Charmey: 15 km east, spa village with Bains de la Gruyère thermal baths
+- Gruyères: 25 km south, famous medieval town with castle and cheese factory
+- Jaun: 10 km southeast, village known for beautiful waterfall
+- Plaffeien: 8 km north, traditional Swiss village
+- Bulle: 35 km southwest, regional center with shops and services
+
+Sports and Adventure Activities:
+Hiking Trails:
+- Lake Circuit Trail: Easy 4 km loop (1.5 hours)
+- Riggisalp to Kaiseregg Summit: Challenging 6 km (4-5 hours return)
+- Euschelspass Trail: Moderate 8 km (3 hours)
+- Brecca Valley Hike: Moderate 10 km (3.5 hours)
+- Schwyberg Peak Trail: Moderate 5 km (2.5 hours)
+
+Winter Activities:
+- Cross-country skiing: 30 km of groomed trails
+- Sledding: 4 km run from Riggisalp to Schwarzsee
+- Snowshoeing: Multiple marked trails
+- Winter hiking: Prepared winter walking paths
+- Ice climbing: At nearby frozen waterfalls (guided tours available)
+
+Summer Activities:
+- Mountain biking: Several marked routes, bike rentals available
+- Fishing: Permit required, available at tourist office
+- Stand-up paddleboarding: Equipment rental at lake
+- Paragliding: Tandem flights from Riggisalp
+- Rock climbing: Routes on Spitzfluh and other peaks
+- Via Ferrata: Guided climbing routes with safety cables
+
+Adventure Sports:
+- Monster Scooter: Ride oversized scooters from Riggisalp down to Schwarzsee
+- Zip-lining: Available in nearby Gantrisch region
+- Canyoning: Guided tours in surrounding gorges
+- Nordic walking: Marked trails with different difficulty levels
+- Trail running: Several marked running routes
+
+Greetings Data: User Greetings Prompts → Suggested Responses: - "Hello",
 “Hi”, “Hey”, “How are you” → “Hello! How can I help you today?” - “Good morning” →
 “Good morning! What would you like to know?” - “Good afternoon” → “Good
 afternoon! How can I assist you?” - “Good evening” → “Good evening! What
