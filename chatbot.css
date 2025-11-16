@@ -85,7 +85,7 @@
         }
 
         .message.user .message-content {
-            background: linear-gradient(135deg, #6B46C1 0%, #553C9A 100%);
+            background-color: #dc3545;
             color: white;
             border-bottom-right-radius: 4px;
         }
@@ -125,7 +125,7 @@
         .send-button {
             width: 36px;
             height: 36px;
-            background: linear-gradient(135deg, #6B46C1 0%, #553C9A 100%);
+            background-color: #dc3545;
             border: none;
             border-radius: 50%;
             color: white;

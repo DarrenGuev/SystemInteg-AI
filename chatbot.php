@@ -4,24 +4,23 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['prompt'])) {
 
     $data = file_get_contents(__DIR__ . '/data.txt.txt');
 
-    $prompt = <<<EOT
-    You are an assistant that must answer questions using only the information provided below.
-    Do not use outside knowledge or assumptions.
-    If the information is insufficient, respond exactly with:
-    'No Specific data about that topic.'
-    
-    IMPORTANT: When comparing the user's question with the data, be case-insensitive. 
-    Treat "hello", "Hello", and "HELLO" as the same word.
-    Match keywords regardless of capitalization.
-        
----- BEGIN DATA ----
+    // Prepare the prompt for Ollama
+    $prompt = "You are a helpful assistant for Schwarzsee, Switzerland tourism information.
+
+INSTRUCTIONS:
+1. ALWAYS respond in a friendly, conversational tone
+2. For greetings (hello, hi, hey, good morning, etc.), respond warmly and ask how you can help
+3. For questions about Schwarzsee, use ONLY the information provided in the dataset below
+4. Keep responses concise (2-3 sentences maximum)
+5. If asked about something not in the dataset, politely say you don't have that information
+6. Be case-insensitive when matching questions
+
+DATASET:
 $data
------ END DATA -----
 
-Question: {$_POST['prompt']}
+USER MESSAGE: {$_POST['prompt']}
 
-Answer:
-EOT;
+YOUR RESPONSE (keep it short and friendly):";
 
     $url = "http://127.0.0.1:11434/api/chat";
 
@@ -70,7 +69,7 @@ EOT;
         <div class="welcome-message">
             <div class="bot-avatar"><img src="images/ollama.png" alt="Bot"></div>
             <div class="welcome-text">
-                👋 Hi! I am your personal assistant.<br>How can I help you?
+                Hi! I am your personal assistant.<br>How can I help you?
             </div>
         </div>
     </div>
@@ -85,7 +84,7 @@ EOT;
     </div>
 
     <div class="powered-by">
-        Powered by <a href="#" target="_blank">Ollama</a>
+        Powered by <b>Ollama Model qwen3:0.6b</b>
     </div>
 
     <script>
