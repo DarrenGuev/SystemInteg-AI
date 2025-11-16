@@ -1,26 +1,37 @@
 Schwarzsee (Lac Noir), Switzerland Dataset
 
-Name: Schwarzsee (German), Lac Noir (French)
-Location: Canton of Fribourg, Switzerland
-Type: Natural mountain lake
-Elevation: 1046 meters above sea level
-Surface Area: 0.47 km2
-Maximum Depth: 10 meters
-Length: 1.4 km
-Width: 0.5 km
-Inflow Streams: Euschelsbach, Seeweidbach
-Outflow: Warme Sense river
+Name: Schwarzsee (German), Lac Noir (French) Location: Canton of
+Fribourg, Switzerland Type: Natural mountain lake Elevation: 1046 meters
+above sea level Surface Area: 0.47 km2 Maximum Depth: 10 meters Length:
+1.4 km Width: 0.5 km Inflow Streams: Euschelsbach, Seeweidbach Outflow:
+Warme Sense river
 
-Surrounding Peaks: Schwyberg (1628 m), Les Reccardets (1923 m), Spitzfluh (1951 m), Kaiseregg (2185 m)
+Surrounding Peaks: - Schwyberg (1628 m) - Les Reccardets (1923 m) -
+Spitzfluh (1951 m) - Kaiseregg (2185 m)
 
-Name Origin or Legend: The lake has dark water, inspiring the name Black Lake. A legend says a giant once washed his feet in it, causing the water to turn dark.
+Name Origin or Legend: The lake has dark water, inspiring the name Black
+Lake. A legend says a giant once washed his feet in it, causing the
+water to turn dark.
 
-Recreational Activities Summer: swimming, pedal boating
-Recreational Activities Winter: ice skating, cross country skiing, walking on frozen lake when safe
+Recreational Activities Summer: - Swimming - Pedal boating
 
-Lake Trail: A 4 km circular trail around the lake with approximately 50 m of ascent.
+Recreational Activities Winter: - Ice skating - Cross country skiing -
+Walking on frozen lake when safe
 
-Nearby Natural Features: limestone mountains, Seeweidbach waterfall, grotto along the trail, Pürrena viewpoint with views of the Pre Alps
+Lake Trail: A 4 km circular trail around the lake with approximately 50
+m of ascent.
 
-Region: Senseland and Gantrisch Nature Park, Fribourg
-Conservation Area: Breccaschlund nature reserve near the lake
+Nearby Natural Features: - Limestone mountains - Seeweidbach waterfall -
+Grotto along the trail - Pürrena viewpoint with views of the Pre Alps
+
+Region: Senseland and Gantrisch Nature Park, Fribourg Conservation Area:
+Breccaschlund nature reserve near the lake
+
+Greetings Data: User Greetings Prompts → Suggested Responses: - “Hello”,
+“Hi”, “Hey”, “How are you” → “Hello! How can I help you today?” - “Good morning” →
+“Good morning! What would you like to know?” - “Good afternoon” → “Good
+afternoon! How can I assist you?” - “Good evening” → “Good evening! What
+can I do for you?” - “Greetings”, “Good day” → “Greetings! How may I
+help?” - “How are you?” → “I’m here and ready to assist! How can I help
+you?” - “Yo”, “Sup”, “Hi there!” → “Hi there! What do you want to
+explore today?”

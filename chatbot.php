@@ -5,10 +5,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['prompt'])) {
     $data = file_get_contents(__DIR__ . '/data.txt.txt');
 
     $prompt = <<<EOT
-    You are a an assistant that must answer questions using only the information provided below.
+    You are an assistant that must answer questions using only the information provided below.
     Do not use outside knowledge or assumptions.
     If the information is insufficient, respond exactly with:
     'No Specific data about that topic.'
+    
+    IMPORTANT: When comparing the user's question with the data, be case-insensitive. 
+    Treat "hello", "Hello", and "HELLO" as the same word.
+    Match keywords regardless of capitalization.
         
 ---- BEGIN DATA ----
 $data
@@ -56,28 +60,75 @@ EOT;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Chatbot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="chatbot.css">
 </head>
 
 <body>
-    <h1>Test Ollama using Qwen3 Model Chatbot</h1>
+    <div class="chat-container" id="chat">
+        <div class="welcome-message">
+            <div class="bot-avatar"><img src="images/ollama.png" alt="Bot"></div>
+            <div class="welcome-text">
+                👋 Hi! I am your personal assistant.<br>How can I help you?
+            </div>
+        </div>
+    </div>
 
-    <div id="chat">chat history</div>
+    <div class="input-container">
+        <input type="text" id="userInput" placeholder="Type your message" onkeypress="handleKeyPress(event)">
+        <button class="send-button" onclick="send_to_chat()" id="sendBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
 
-    <input type="text" id="userInput" placeholder="Type your message....">
-    <button onclick="send_to_chat()">SEND</button>
+    <div class="powered-by">
+        Powered by <a href="#" target="_blank">Ollama</a>
+    </div>
 
     <script>
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                send_to_chat();
+            }
+        }
+
         function send_to_chat() {
             const chat = document.getElementById("chat");
             const input = document.getElementById("userInput");
-            const text = input.value;
+            const sendBtn = document.getElementById("sendBtn");
+            const text = input.value.trim();
 
-            chat.innerHTML += "<p><b>You:</b> " + text + "</p>";
+            if (!text) return;
+
+            // Add user message
+            const userMsg = document.createElement('div');
+            userMsg.className = 'message user';
+            userMsg.innerHTML = `<div class="message-content">${escapeHtml(text)}</div>`;
+            chat.appendChild(userMsg);
+
             input.value = "";
+            sendBtn.disabled = true;
+            chat.scrollTop = chat.scrollHeight;
 
-            const reply_id = "reply_" + Date.now();
-            chat.innerHTML += "<p id='" + reply_id + "'><b>Ollama:</b> thinking...</p>";
+            // Add typing indicator
+            const typingMsg = document.createElement('div');
+            typingMsg.className = 'message bot';
+            typingMsg.id = 'typing_' + Date.now();
+            typingMsg.innerHTML = `
+                <div class="bot-avatar"><img src="images/ollama.png" alt="Bot"></div>
+                <div class="message-content">
+                    <div class="typing-indicator">
+                        <div class="typing-dot"></div>
+                        <div class="typing-dot"></div>
+                        <div class="typing-dot"></div>
+                    </div>
+                </div>
+            `;
+            chat.appendChild(typingMsg);
+            chat.scrollTop = chat.scrollHeight;
 
             fetch("chatbot.php", {
                     method: "POST",
@@ -88,11 +139,38 @@ EOT;
                 })
                 .then(res => res.text())
                 .then(reply => {
-                    document.getElementById(reply_id).innerHTML = "<b>Ollama:</b> " + reply;
+                    // Remove typing indicator
+                    typingMsg.remove();
+
+                    // Add bot reply
+                    const botMsg = document.createElement('div');
+                    botMsg.className = 'message bot';
+                    botMsg.innerHTML = `
+                        <div class="bot-avatar"><img src="images/ollama.png" alt="Bot"></div>
+                        <div class="message-content">${escapeHtml(reply)}</div>
+                    `;
+                    chat.appendChild(botMsg);
+                    chat.scrollTop = chat.scrollHeight;
+                    sendBtn.disabled = false;
                 })
                 .catch(() => {
-                    alert("Error communicating with the chatbot.");
+                    typingMsg.remove();
+                    const errorMsg = document.createElement('div');
+                    errorMsg.className = 'message bot';
+                    errorMsg.innerHTML = `
+                        <div class="bot-avatar"><img src="images/ollama.png" alt="Bot"></div>
+                        <div class="message-content">Sorry, I encountered an error. Please try again.</div>
+                    `;
+                    chat.appendChild(errorMsg);
+                    chat.scrollTop = chat.scrollHeight;
+                    sendBtn.disabled = false;
                 });
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
         }
     </script>
 
